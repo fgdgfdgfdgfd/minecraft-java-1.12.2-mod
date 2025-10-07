@@ -1,0 +1,16 @@
+[
+{
+  "modid": "creativesurvival",
+  "name": "Creative Survival",
+  "description": "A mod that adds a new game mode that combines creative and survival.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Jules"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
